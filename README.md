@@ -6,13 +6,13 @@ place to manage account selection, browser sessions, proxies, and batch jobs
 so you don’t have to rebuild that logic for every site.
 The companion [`$website-cli` agent skill](.agents/skills/website-cli/SKILL.md)
 helps coding agents build and extend site integrations and migrate existing
-automations to the framework. See [github-cli](https://github.com/TheKevinWang/github_cli) as an example. 
+automations to the framework. 
 
 In each site module, you write the steps for signing in and performing tasks
 using the site’s API or a browser. You implement each task once and can run it
 from the command line or from Python. For example, the included Hacker News
 module uses the same Python code to fetch top stories whether you run
-`website-cli hn top --limit 5` or call `await client.run(limit=5)`.
+`website-cli hn top --limit 5` or call `await client.run(limit=5)`. See [github-cli](https://github.com/TheKevinWang/github_cli) for a more realistic example. 
 
 ## Install
 
