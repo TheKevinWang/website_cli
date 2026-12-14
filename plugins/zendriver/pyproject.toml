@@ -1,0 +1,21 @@
+[project]
+license = "AGPL-3.0-only"
+license-files = ["LICENSE"]
+name = "website-cli-zendriver"
+version = "0.1.1"
+description = "Public Zendriver Chrome backend for Website CLI"
+requires-python = ">=3.11"
+dependencies = ["website-cli-community>=0.1.1,<0.2", "zendriver==0.15.5"]
+
+[project.entry-points."website_cli.browser_backends"]
+zendriver = "website_cli_zendriver:ZendriverBackend"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/website_cli_zendriver"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/pyproject.toml", "/LICENSE"]
