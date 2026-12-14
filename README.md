@@ -1,4 +1,4 @@
-# Website CLI Community
+# Website CLI
 
 Website CLI is a Python framework for automating tasks across multiple websites,
 especially when you need to sign in with different accounts. It gives you one
