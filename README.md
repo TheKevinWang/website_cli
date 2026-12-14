@@ -6,7 +6,7 @@ place to manage account selection, browser sessions, proxies, and batch jobs
 so you don’t have to rebuild that logic for every site.
 The companion [`$website-cli` agent skill](.agents/skills/website-cli/SKILL.md)
 helps coding agents build and extend site integrations and migrate existing
-automations to the framework.
+automations to the framework. See [github-cli](https://github.com/TheKevinWang/github_cli) as an example. 
 
 In each site module, you write the steps for signing in and performing tasks
 using the site’s API or a browser. You implement each task once and can run it
